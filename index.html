@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthalap — স্বাস্থ্য নিয়ে আলাপ | Doctor-led health conversations</title>
+  <meta name="description" content="Healthalap brings trusted Bangladeshi doctors to your screen — clear health do's and don'ts, disease guides, Facebook Reels, 20+ visual health posts, explainer videos and doctor podcasts." />
+  <meta name="theme-color" content="#0A3A4E" />
+  <link rel="canonical" href="https://healthalap.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://healthalap.com/" />
+  <meta property="og:title" content="Healthalap — Health, in honest conversation." />
+  <meta property="og:description" content="Doctor-led health education for every Bangladeshi: disease guides, do's & don'ts, Facebook Reels, explainers and podcasts." />
+  <meta property="og:image" content="https://healthalap.com/assets/img/logo-full.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%230A3A4E' d='M33 20H43Q46 20 46 23V77Q46 80 43 80H36L17 92L27 77Q22 74 22 67V31Q22 20 33 20Z'/%3E%3Cpath fill='%2300A887' d='M67 80H57Q54 80 54 77V23Q54 20 57 20H64L83 8L73 23Q78 26 78 33V69Q78 80 67 80Z'/%3E%3Crect x='44' y='44' width='12' height='12' fill='%23057a73'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Reusable SVG defs -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="hBar" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#0A3A4E" />
+        <stop offset="1" stop-color="#00A887" />
+      </linearGradient>
+      <symbol id="logo-mark" viewBox="0 0 100 100">
+        <path class="lm-left" fill="#0A3A4E" d="M33 20H43Q46 20 46 23V77Q46 80 43 80H36L17 92L27 77Q22 74 22 67V31Q22 20 33 20Z" />
+        <path class="lm-right" fill="#00A887" d="M67 80H57Q54 80 54 77V23Q54 20 57 20H64L83 8L73 23Q78 26 78 33V69Q78 80 67 80Z" />
+        <rect class="lm-bar" x="44" y="44" width="12" height="12" fill="url(#hBar)" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Page loader -->
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-mark"><use href="#logo-mark" /></svg>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Healthalap home">
+        <svg class="brand-mark"><use href="#logo-mark" /></svg>
+        <span class="brand-word"><b>Health</b><i>alap</i></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-drop" id="diseaseDrop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">
+            Disease
+            <svg viewBox="0 0 24 24" class="chev"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+          <div class="drop-menu" role="menu">
+            <span class="drop-title">In-Depth Guides · রোগের গাইড</span>
+            <button type="button" role="menuitem" data-open-guide="heart-attack"><strong>Angina / Heart Attack</strong><span class="bn">হৃদরোগ ও হার্ট অ্যাটাক</span></button>
+            <button type="button" role="menuitem" data-open-guide="hypertension"><strong>Hypertension</strong><span class="bn">উচ্চ রক্তচাপ</span></button>
+            <button type="button" role="menuitem" data-open-guide="diabetes"><strong>Diabetes</strong><span class="bn">ডায়াবেটিস</span></button>
+            <button type="button" role="menuitem" data-open-guide="piles"><strong>Piles (Hemorrhoids)</strong><span class="bn">পাইলস (অর্শ)</span></button>
+            <button type="button" role="menuitem" data-open-guide="stroke"><strong>Stroke</strong><span class="bn">স্ট্রোক</span></button>
+            <button type="button" role="menuitem" data-open-guide="kidney"><strong>Kidney Health</strong><span class="bn">কিডনি রোগ ও সুরক্ষা</span></button>
+          </div>
+        </div>
+        <a href="#dos">Do's &amp; Don'ts</a>
+        <a href="#reels">Reels</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#daily-posts">Health Posts</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Search topics, reels and posts" title="Search (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <a href="https://www.facebook.com/people/HealthAlap/61597936297563/" target="_blank" rel="noopener" class="icon-btn" aria-label="Healthalap on Facebook">
+          <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z" fill="currentColor"/></svg>
+        </a>
+        <a href="#subscribe" class="btn btn-sm btn-dark magnetic">Subscribe</a>
+        <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <div class="mob-guides">
+        <span class="mob-label">Disease Guides · রোগসমূহ</span>
+        <div class="mob-guide-pills">
+          <button type="button" data-open-guide="heart-attack">Heart Attack</button>
+          <button type="button" data-open-guide="hypertension">Hypertension</button>
+          <button type="button" data-open-guide="diabetes">Diabetes</button>
+          <button type="button" data-open-guide="piles">Piles</button>
+          <button type="button" data-open-guide="stroke">Stroke</button>
+          <button type="button" data-open-guide="kidney">Kidney</button>
+        </div>
+      </div>
+      <a href="#dos">Do's &amp; Don'ts</a>
+      <a href="#reels">Facebook Reels</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#daily-posts">20 Health Posts</a>
+      <a href="#about">About &amp; FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#subscribe" class="btn btn-dark">Get Free Health Tips</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span>
+      </div>
+      <div class="container hero-copy">
+        <a href="#reels" class="pill" data-reveal>
+          <span class="pulse-dot"></span>
+          5 new Healthalap Reels live on Facebook
+          <span class="pill-bn">· স্বাস্থ্য নিয়ে আলাপ</span>
+          <svg viewBox="0 0 24 24" class="arr"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+        <h1 class="hero-title" data-split>Health, in honest <span class="grad">conversation.</span></h1>
+
+        <!-- HealthStory-inspired rotating Bangla condition ticker -->
+        <div class="hero-ticker" data-reveal style="--d:.42s">
+          <span class="bn">সুস্বাস্থ্যে কাটুক সারা বছর —</span>
+          <button type="button" class="ticker-chip bn" id="heroTickerBtn" data-open-guide="heart-attack" title="Open guide">
+            <span id="heroTickerWord">হৃদরোগ</span>
+            <span class="ticker-caret" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <p class="hero-sub" data-reveal style="--d:.52s">
+          Healthalap brings Bangladesh's trusted doctors to your screen — clear do's and don'ts,
+          disease guides, Facebook Reels and real conversations that help you act <em>before</em> illness does.
+        </p>
+        <div class="hero-actions" data-reveal style="--d:.65s">
+          <a href="#reels" class="btn btn-primary magnetic">
+            <svg viewBox="0 0 24 24" class="ic-play"><path d="M8 5v14l11-7z"/></svg>
+            Watch Facebook Reels
+          </a>
+          <a href="#topics" class="btn btn-ghost magnetic">Explore Disease Guides</a>
+          <a href="#daily-posts" class="btn btn-ghost magnetic">20 Health Posts</a>
+        </div>
+        <p class="hero-bn" data-reveal style="--d:.78s">সঠিক তথ্য, সুস্থ জীবন · স্বাস্থ্য বিষয়ক টিপস পেতে, আমাদের সাথেই থাকুন।</p>
+      </div>
+
+      <div class="hero-media-wrap">
+        <div class="hero-media" id="heroMedia">
+          <img src="assets/img/hero-podcast.jpg" alt="A Bangladeshi doctor and host recording a Healthalap podcast episode" onerror="this.style.display='none'" />
+          <div class="hero-media-shade"></div>
+          <div class="now-card glass">
+            <button class="now-play" data-open-modal aria-label="Play episode">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <div>
+              <span class="now-label">Featured · Episode &amp; Reel</span>
+              <strong>“বুকে চাপ, সাথে ঘাম? গ্যাস নাও হতে পারে”</strong>
+              <span class="now-meta">Heart Attack awareness · Watch Reel &amp; Full Guide</span>
+            </div>
+          </div>
+          <div class="hero-tags">
+            <a href="#podcast" class="glass">🎙 Doctor Podcast</a>
+            <a href="#reels" class="glass">🎬 FB Reels</a>
+            <a href="#daily-posts" class="glass">📌 20 Visual Posts</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat" data-reveal><strong><span data-count="100">0</span>%</strong><span>Evidence &amp; doctor-backed</span></div>
+        <div class="stat" data-reveal style="--d:.1s"><strong><span data-count="20">0</span>+</strong><span>Visual health posts (WHO/CDC)</span></div>
+        <div class="stat" data-reveal style="--d:.2s"><strong><span data-count="6">0</span></strong><span>In-depth disease guides</span></div>
+        <div class="stat" data-reveal style="--d:.3s"><strong>বাং + EN</strong><span>Bangla-first, bilingual</span></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>হৃদরোগ</span><i>●</i><span>Diabetes</span><i>●</i><span>উচ্চ রক্তচাপ</span><i>●</i><span>Piles</span><i>●</i><span>স্ট্রোক</span><i>●</i><span>Kidney Health</span><i>●</i><span>পাইলস</span><i>●</i><span>Dengue &amp; First Aid</span><i>●</i><span>ঘুম ও জীবনযাপন</span><i>●</i><span>Heart Attack</span><i>●</i>
+        <span>হৃদরোগ</span><i>●</i><span>Diabetes</span><i>●</i><span>উচ্চ রক্তচাপ</span><i>●</i><span>Piles</span><i>●</i><span>স্ট্রোক</span><i>●</i><span>Kidney Health</span><i>●</i><span>পাইলস</span><i>●</i><span>Dengue &amp; First Aid</span><i>●</i><span>ঘুম ও জীবনযাপন</span><i>●</i><span>Heart Attack</span><i>●</i>
+      </div>
+    </div>
+
+    <!-- ============ MISSION (scroll highlight) ============ -->
+    <section class="mission" id="mission">
+      <div class="mission-sticky">
+        <div class="container">
+          <span class="eyebrow" data-reveal>Why Healthalap</span>
+          <p class="mission-text" data-highlight>
+            Most health problems in Bangladesh don't begin as emergencies. They begin as small habits, ignored symptoms and forwarded myths. Healthalap exists to change that — with real doctors, plain language and one honest conversation at a time.
+          </p>
+          <p class="mission-bn" data-reveal>অসুখ হওয়ার আগেই জানুন — কী করবেন, আর কী করবেন না।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOPICS / SILENT DISEASES (bento + guides) ============ -->
+    <section class="section topics" id="topics">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Silent Diseases &amp; Guides · স্বাস্থ্য বিষয়</span>
+            <h2 class="h2" data-reveal>Diseases that harm millions —<br /><span class="grad">explained clearly.</span></h2>
+          </div>
+          <p class="lead" data-reveal>Tap any condition to open its complete Healthalap Guide: causes, risk factors, early symptoms, 3-step action plan, daily habits, FAQs, and matching Reels.</p>
+        </div>
+
+        <!-- Quick disease jump pills (HealthStory priority diseases + Stroke & Kidney) -->
+        <div class="guide-bar" data-reveal>
+          <button type="button" class="guide-pill" data-open-guide="heart-attack"><span>❤</span> Angina / Heart Attack <em class="bn">হৃদরোগ</em></button>
+          <button type="button" class="guide-pill" data-open-guide="hypertension"><span>🩺</span> Hypertension <em class="bn">উচ্চ রক্তচাপ</em></button>
+          <button type="button" class="guide-pill" data-open-guide="diabetes"><span>🩸</span> Diabetes <em class="bn">ডায়াবেটিস</em></button>
+          <button type="button" class="guide-pill" data-open-guide="piles"><span>🩹</span> Piles <em class="bn">পাইলস</em></button>
+          <button type="button" class="guide-pill" data-open-guide="stroke"><span>🧠</span> Stroke <em class="bn">স্ট্রোক</em></button>
+          <button type="button" class="guide-pill" data-open-guide="kidney"><span>💧</span> Kidney Health <em class="bn">কিডনি</em></button>
+        </div>
+
+        <div class="bento">
+          <button type="button" class="tile tile-xl spot" data-open-guide="heart-attack" data-reveal>
+            <img src="assets/img/heart.jpg" alt="" onerror="this.style.display='none'" />
+            <div class="tile-shade"></div>
+            <div class="tile-body">
+              <span class="chip chip-light">Urgent Care · Guide + Reel</span>
+              <h3>Heart Attack &amp; Angina</h3>
+              <p class="bn">হৃদরোগ ও হার্ট অ্যাটাক</p>
+              <p>Often mistaken as “gas” or normal chest discomfort. Learn the signs that mean hospital, not antacid.</p>
+              <span class="tile-link">Open full guide <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </button>
+
+          <button type="button" class="tile tile-tall spot" data-open-guide="hypertension" data-reveal style="--d:.08s">
+            <img src="assets/img/food.jpg" alt="" onerror="this.style.display='none'" />
+            <div class="tile-shade"></div>
+            <div class="tile-body">
+              <span class="chip chip-light">120/80 Target</span>
+              <h3>Hypertension &amp; Salt</h3>
+              <p class="bn">উচ্চ রক্তচাপ</p>
+              <p>The “silent killer” — usually zero symptoms until damage occurs. Know your numbers.</p>
+              <span class="tile-link">Open full guide <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </button>
+
+          <button type="button" class="tile spot tile-icon" data-open-guide="diabetes" data-reveal style="--d:.12s">
+            <span class="t-ic t-ic-green"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></span>
+            <h3>Diabetes</h3><p class="bn">ডায়াবেটিস</p>
+            <p>Hidden for years, then harms eyes, kidneys, nerves and heart.</p>
+            <span class="tile-mini-link">Full guide →</span>
+          </button>
+
+          <button type="button" class="tile spot tile-icon" data-open-guide="piles" data-reveal style="--d:.16s">
+            <span class="t-ic t-ic-pink"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M9 12h6M12 9v6"/></svg></span>
+            <h3>Piles</h3><p class="bn">পাইলস (অর্শ)</p>
+            <p>Common, painful, and often ignored due to embarrassment — treatable early.</p>
+            <span class="tile-mini-link">Full guide →</span>
+          </button>
+
+          <button type="button" class="tile spot tile-icon" data-open-guide="stroke" data-reveal style="--d:.2s">
+            <span class="t-ic t-ic-navy"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
+            <h3>Stroke</h3><p class="bn">স্ট্রোক</p>
+            <p>Face droop, arm weakness, slurred speech — act BE FAST.</p>
+            <span class="tile-mini-link">Full guide →</span>
+          </button>
+
+          <button type="button" class="tile spot tile-icon" data-open-guide="kidney" data-reveal style="--d:.24s">
+            <span class="t-ic t-ic-amber"><svg viewBox="0 0 24 24"><path d="M12 21c-4.5 0-8-3.2-8-8 0-4.2 3.2-7.5 6-10 1.4 2 2 3.8 2 5 0-1.2.6-3 2-5 2.8 2.5 6 5.8 6 10 0 4.8-3.5 8-8 8z"/></svg></span>
+            <h3>Kidney Health</h3><p class="bn">কিডনি সুরক্ষা</p>
+            <p>Foamy urine, OTC painkillers &amp; yearly kidney checks.</p>
+            <span class="tile-mini-link">Full guide →</span>
+          </button>
+
+          <a href="#daily-posts" class="tile tile-wide spot" data-reveal style="--d:.28s">
+            <img src="assets/img/sleep-mind.jpg" alt="" onerror="this.style.display='none'" />
+            <div class="tile-shade"></div>
+            <div class="tile-body">
+              <span class="chip chip-light">20 Visual Cards · WHO &amp; CDC</span>
+              <h3>Sleep, First Aid, Child Safety &amp; Daily Habits</h3>
+              <p class="bn">ঘুম, জরুরি প্রাথমিক চিকিৎসা ও দৈনন্দিন সচেতনতা</p>
+              <span class="tile-link">Browse all 20 posts <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DO'S & DON'TS ============ -->
+    <section class="section dos" id="dos">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow" data-reveal>Do's &amp; Don'ts · করণীয় ও বর্জনীয়</span>
+          <h2 class="h2" data-reveal>Simple rules.<br /><span class="grad">Serious impact.</span></h2>
+        </div>
+
+        <div class="segmented" role="tablist" data-reveal>
+          <span class="seg-pill"></span>
+          <button role="tab" class="active" data-panel="do">✓ Do's</button>
+          <button role="tab" data-panel="dont">✕ Don'ts</button>
+          <button role="tab" data-panel="myth">? Myth or Fact</button>
+        </div>
+
+        <div class="panels">
+          <div class="panel active" data-panel="do">
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Walk 30 minutes, 5 days a week</h4><p>The cheapest medicine for your heart, sugar and mood.</p></div></div>
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Check your BP every year after 30</h4><p>High blood pressure is silent — measure it, don't guess it.</p></div></div>
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Fill half your plate with vegetables</h4><p>Keep the rice — just make it a quarter of the plate.</p></div></div>
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Sleep 7–8 hours, screens off 30 min prior</h4><p>Good sleep lowers blood pressure, sugar swings and stress.</p></div></div>
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Wash dog-bite wounds 15 min with soap</h4><p>Start immediately with running water and soap, then rush to hospital.</p></div></div>
+            <div class="rule"><span class="r-ic ok">✓</span><div><h4>Test kidneys yearly if you have diabetes</h4><p>One blood test (eGFR) and one urine test (ACR) protect your kidneys early.</p></div></div>
+          </div>
+
+          <div class="panel" data-panel="dont">
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't dismiss chest pain as “gas”</h4><p>Pressure with sweating or arm/jaw pain needs a hospital — now.</p></div></div>
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't take OTC painkillers routinely</h4><p>Frequent unsupervised painkillers silently damage your kidneys.</p></div></div>
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't drink raw date palm sap (কাঁচা রস)</h4><p>Bat-contaminated raw sap can carry deadly Nipah virus in winter.</p></div></div>
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't put spoons or fingers in a seizure mouth</h4><p>Turn the person gently on their side and time the seizure instead.</p></div></div>
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't stop BP or diabetes meds on your own</h4><p>“Normal” readings mean the medicine is working — never quit abruptly.</p></div></div>
+            <div class="rule"><span class="r-ic no">✕</span><div><h4>Don't take antibiotics for a common cold</h4><p>Colds are viral — unnecessary antibiotics create dangerous resistance.</p></div></div>
+          </div>
+
+          <div class="panel" data-panel="myth">
+            <div class="flip" tabindex="0">
+              <div class="flip-inner">
+                <div class="flip-face front"><span class="tag myth">Myth</span><h4>“Diabetes only comes from eating too much sugar.”</h4><span class="tap">Tap to reveal the fact ↻</span></div>
+                <div class="flip-face back"><span class="tag fact">Fact</span><p>Genetics, abdominal weight, inactivity, stress and overall refined carbs all play a role. Sugar alone isn't the whole story.</p></div>
+              </div>
+            </div>
+            <div class="flip" tabindex="0">
+              <div class="flip-inner">
+                <div class="flip-face front"><span class="tag myth">Myth</span><h4>“Only old people get heart attacks.”</h4><span class="tap">Tap to reveal the fact ↻</span></div>
+                <div class="flip-face back"><span class="tag fact">Fact</span><p>South Asians tend to develop heart disease earlier — many patients in Bangladesh are in their 30s and 40s.</p></div>
+              </div>
+            </div>
+            <div class="flip" tabindex="0">
+              <div class="flip-inner">
+                <div class="flip-face front"><span class="tag myth">Myth</span><h4>“Opening a window clears cigarette smoke indoors.”</h4><span class="tap">Tap to reveal the fact ↻</span></div>
+                <div class="flip-face back"><span class="tag fact">Fact</span><p>Smoke lingers in rooms for hours even with fans and open windows. Keep your home 100% smoke-free.</p></div>
+              </div>
+            </div>
+            <div class="flip" tabindex="0">
+              <div class="flip-inner">
+                <div class="flip-face front"><span class="tag myth">Myth</span><h4>“My BP is normal now, so I can stop the medicine.”</h4><span class="tap">Tap to reveal the fact ↻</span></div>
+                <div class="flip-face back"><span class="tag fact">Fact</span><p>It's normal <em>because</em> of the medicine. Only your doctor should change or stop your dose.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="fine center" data-reveal>Educational guidance only — always consult your doctor for personal medical advice.</p>
+      </div>
+    </section>
+
+    <!-- ============ FORMATS (pinned horizontal scroll) ============ -->
+    <section class="formats" id="formats">
+      <div class="formats-sticky">
+        <div class="container formats-head">
+          <div>
+            <span class="eyebrow light">Ways to learn · যেভাবে শিখবেন</span>
+            <h2 class="h2 light">One mission.<br /><span class="grad-light">Six formats.</span></h2>
+          </div>
+          <div class="formats-progress"><span></span></div>
+        </div>
+        <div class="formats-track" id="formatsTrack">
+          <a href="#podcast" class="fcard fcard-img">
+            <img src="assets/img/hero-podcast.jpg" alt="" onerror="this.style.display='none'" />
+            <div class="fcard-shade"></div>
+            <div class="fcard-body"><span class="fnum">01</span><h3>Doctor Podcasts</h3><p>Long, unhurried conversations with specialists — the full story behind every condition.</p><span class="fmeta">30–60 min · YouTube &amp; Spotify</span></div>
+          </a>
+          <a href="#reels" class="fcard fcard-img">
+            <img src="assets/img/talking-head.jpg" alt="" onerror="this.style.display='none'" />
+            <div class="fcard-shade"></div>
+            <div class="fcard-body"><span class="fnum">02</span><h3>Talking Head Videos</h3><p>A doctor, a camera and one clear answer to one real question.</p><span class="fmeta">2–5 min · Facebook &amp; YouTube</span></div>
+          </a>
+          <a href="#reels" class="fcard fcard-grad g1">
+            <div class="fviz viz-play"><span></span><span></span><span></span></div>
+            <div class="fcard-body"><span class="fnum">03</span><h3>Explainer Videos</h3><p>Animated 3D, Bangla-voiced breakdowns of how the body works — and what goes wrong.</p><span class="fmeta">1–8 min · Live on Facebook</span></div>
+          </a>
+          <a href="#daily-posts" class="fcard fcard-grad g2">
+            <div class="fviz viz-post"><i></i><i></i><i></i><i></i></div>
+            <div class="fcard-body"><span class="fnum">04</span><h3>Informative Posts</h3><p>20+ WHO &amp; CDC-sourced Bangla infographic cards built to save and share with family.</p><span class="fmeta">20 Posts · View Slider ↓</span></div>
+          </a>
+          <a href="#reels" class="fcard fcard-grad g3">
+            <div class="fviz viz-reel"><b></b></div>
+            <div class="fcard-body"><span class="fnum">05</span><h3>Reels &amp; Shorts</h3><p>Fast, high-retention clips: symptom awareness, myth vs fact, quick advice.</p><span class="fmeta">5 Reels live · Watch now ↓</span></div>
+          </a>
+          <a href="#contact" class="fcard fcard-grad g4">
+            <div class="fviz viz-live"><span>LIVE</span></div>
+            <div class="fcard-body"><span class="fnum">06</span><h3>Live Q&amp;A</h3><p>Ask your questions directly to doctors in our monthly live sessions.</p><span class="fmeta">Monthly · Submit a Question ↓</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PODCAST ============ -->
+    <section class="section podcast" id="podcast">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow light" data-reveal>The Healthalap Podcast</span>
+            <h2 class="h2 light" data-reveal>Real doctors.<br /><span class="grad-light">Unhurried answers.</span></h2>
+          </div>
+          <div class="platforms" data-reveal>
+            <a href="https://www.facebook.com/people/HealthAlap/61597936297563/" target="_blank" rel="noopener" class="plat"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>Facebook</a>
+            <a href="#watch" class="plat"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9 .8 10.9v1.8c0 1.9.2 3.7.2 3.7s.2 1.6.9 2.3c.9.9 2 .9 2.6 1 1.8.2 7.5.3 7.5.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.7v-1.8C23.2 9 23 7.2 23 7.2zM9.7 14.9V8.6l6 3.2-6 3.1z"/></svg>YouTube</a>
+            <a href="#watch" class="plat"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm5 15.9a.7.7 0 0 1-1 .2c-2.7-1.6-6.1-2-10.1-1.1a.7.7 0 1 1-.3-1.4c4.4-1 8.1-.6 11.1 1.3.3.2.4.7.3 1zm1.4-3.1a.9.9 0 0 1-1.2.3c-3.1-1.9-7.8-2.4-11.4-1.3a.9.9 0 1 1-.5-1.7c4.2-1.3 9.3-.7 12.8 1.5.4.2.5.8.3 1.2zm.1-3.2C14.8 8.4 8.8 8.2 5.3 9.3a1 1 0 1 1-.6-2c4-1.2 10.6-1 14.8 1.5a1 1 0 0 1-1 1.8z"/></svg>Spotify</a>
+          </div>
+        </div>
+
+        <div class="pod-grid">
+          <article class="pod-feature spot" data-reveal>
+            <div class="pod-art">
+              <img src="assets/img/hero-podcast.jpg" alt="" onerror="this.style.display='none'" />
+              <span class="ep-badge">EP 01 · New</span>
+            </div>
+            <div class="pod-info">
+              <span class="pod-guest">Featuring a Senior Consultant Cardiologist</span>
+              <h3>“It's just gas” — When chest pain is actually your heart</h3>
+              <p>Why so many Bangladeshis reach the hospital too late, the 5 warning signs to never ignore, and exactly what to do in the first golden hour.</p>
+              <div class="player">
+                <button class="pp" id="ppBtn" aria-label="Play preview">
+                  <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  <svg class="i-pause" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+                </button>
+                <div class="wave" id="wave" aria-hidden="true"></div>
+                <span class="time" id="ppTime">00:00 / 42:18</span>
+              </div>
+              <ul class="timestamps">
+                <li><b>00:00</b> Why “gas pain” is so often misread</li>
+                <li><b>08:42</b> 5 heart-attack signs in women &amp; diabetics</li>
+                <li><b>21:15</b> The golden hour: what family should do</li>
+                <li><b>33:50</b> Do's &amp; don'ts after a cardiac event</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="ep-list">
+            <button type="button" class="ep" data-open-guide="diabetes" data-reveal style="--d:.05s"><span class="ep-n">02</span><div><h4>Diabetes in your 30s: the silent decade</h4><span>Endocrinologist · 38 min · Open Guide</span></div><span class="ep-play">▶</span></button>
+            <button type="button" class="ep" data-open-guide="hypertension" data-reveal style="--d:.1s"><span class="ep-n">03</span><div><h4>Salt, BP and the Bangladeshi kitchen</h4><span>Cardiologist · 45 min · Open Guide</span></div><span class="ep-play">▶</span></button>
+            <button type="button" class="ep" data-open-guide="kidney" data-reveal style="--d:.15s"><span class="ep-n">04</span><div><h4>Painkillers &amp; foamy urine: protecting your kidneys</h4><span>Nephrologist · 41 min · Open Guide</span></div><span class="ep-play">▶</span></button>
+            <button type="button" class="ep" data-open-guide="piles" data-reveal style="--d:.2s"><span class="ep-n">05</span><div><h4>Piles without embarrassment: myths vs medical care</h4><span>Colorectal Surgeon · 34 min · Open Guide</span></div><span class="ep-play">▶</span></button>
+            <a href="#reels" class="ep-all" data-reveal style="--d:.25s">Watch live Healthalap Reels ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACEBOOK REELS CAROUSEL (HealthStory Signature + Live FB Integration) ============ -->
+    <section class="section reels-sec" id="reels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Reels · হেলথ টিপস · Live from Facebook</span>
+            <h2 class="h2" data-reveal>Watch Healthalap<br /><span class="grad">Reels right here.</span></h2>
+          </div>
+          <div class="reels-head-right" data-reveal>
+            <p class="lead">Fast 1-minute Bangla health explainers directly integrated from our official Facebook page. Tap Play to stream the Facebook Reel inline or expand to theater view.</p>
+            <div class="reels-head-actions">
+              <a href="https://www.facebook.com/profile.php?id=61597936297563&sk=reels_tab" target="_blank" rel="noopener" class="btn btn-sm btn-dark magnetic">
+                <svg viewBox="0 0 24 24" style="width:16px;height:16px"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>
+                All Reels on Facebook ↗
+              </a>
+              <div class="slider-nav">
+                <button type="button" class="s-arrow" id="reelsPrev" aria-label="Previous reels"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+                <button type="button" class="s-arrow" id="reelsNext" aria-label="Next reels"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter pills -->
+        <div class="filter-bar" id="reelsFilter" role="tablist" aria-label="Filter Facebook Reels" data-reveal>
+          <button type="button" class="fpill active" data-cat="all">All Reels <span>5</span></button>
+          <button type="button" class="fpill" data-cat="kidney">Kidney · কিডনি <span>2</span></button>
+          <button type="button" class="fpill" data-cat="heart">Heart · হৃদরোগ <span>1</span></button>
+          <button type="button" class="fpill" data-cat="stroke">Stroke · স্ট্রোক <span>1</span></button>
+          <button type="button" class="fpill" data-cat="safety">Prevention · সতর্কতা <span>1</span></button>
+        </div>
+      </div>
+
+      <!-- Full-bleed smooth snap track -->
+      <div class="carousel-shell">
+        <div class="reels-track" id="reelsTrack" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="container process-grid">
+        <div class="process-intro">
+          <span class="eyebrow" data-reveal>Our content approach</span>
+          <h2 class="h2" data-reveal>From a doctor's<br />chamber to <span class="grad">your phone.</span></h2>
+          <p class="lead" data-reveal>Every Healthalap piece passes through the same careful process — so what reaches you is accurate, simple and safe to act on.</p>
+          <div class="trust" data-reveal>
+            <svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+            <span><b>No influencers. No actors.</b> Only qualified medical professionals &amp; WHO/CDC guidelines.</span>
+          </div>
+        </div>
+        <ol class="steps" id="steps">
+          <span class="steps-line"><span></span></span>
+          <li class="step" data-reveal><span class="step-n">01</span><div><h3>Doctor Guidance</h3><p>Registered specialists define the topic, the facts and the advice — in their own words.</p></div></li>
+          <li class="step" data-reveal><span class="step-n">02</span><div><h3>Research &amp; Verify</h3><p>Every claim is cross-checked against WHO, CDC and clinical guidelines before a single frame is cut.</p></div></li>
+          <li class="step" data-reveal><span class="step-n">03</span><div><h3>Simplify &amp; Design</h3><p>We highlight key points, add Bangla subtitles and 3D visuals so anyone can understand.</p></div></li>
+          <li class="step" data-reveal><span class="step-n">04</span><div><h3>Publish &amp; Listen</h3><p>Shared on Facebook, YouTube, Instagram and TikTok — and your questions shape the next episode.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WATCH / DISTRIBUTION ============ -->
+    <section class="section watch" id="watch">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow" data-reveal>Where to watch</span>
+          <h2 class="h2" data-reveal>Wherever you scroll,<br /><span class="grad">we're there.</span></h2>
+        </div>
+        <div class="watch-grid">
+          <a href="https://www.facebook.com/people/HealthAlap/61597936297563/" target="_blank" rel="noopener" class="wcard spot w-fb" data-reveal>
+            <span class="w-ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></span>
+            <h3>Facebook</h3><p>Our main community — 1K+ followers, 5 live Reels, shareable Bangla posts and Live Q&amp;A.</p>
+            <span class="w-fmt">Live · 5 Reels &amp; Daily Posts</span><span class="w-go">Follow HealthAlap →</span>
+          </a>
+          <a href="#podcast" class="wcard spot w-yt" data-reveal style="--d:.08s">
+            <span class="w-ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9 .8 10.9v1.8c0 1.9.2 3.7.2 3.7s.2 1.6.9 2.3c.9.9 2 .9 2.6 1 1.8.2 7.5.3 7.5.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.7v-1.8C23.2 9 23 7.2 23 7.2zM9.7 14.9V8.6l6 3.2-6 3.1z"/></svg></span>
+            <h3>YouTube</h3><p>Full doctor podcasts, in-depth disease series and patient FAQs.</p>
+            <span class="w-fmt">8–60 min · Shorts</span><span class="w-go">Watch episodes →</span>
+          </a>
+          <a href="#daily-posts" class="wcard spot w-ig" data-reveal style="--d:.16s">
+            <span class="w-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></span>
+            <h3>Instagram</h3><p>Save-worthy infographics, carousels and quick reels for daily habits.</p>
+            <span class="w-fmt">Carousels · Reels</span><span class="w-go">Browse 20 posts →</span>
+          </a>
+          <a href="#reels" class="wcard spot w-tt" data-reveal style="--d:.24s">
+            <span class="w-ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></span>
+            <h3>TikTok</h3><p>Myth vs fact in under a minute — made for sharing with family.</p>
+            <span class="w-fmt">20–60 sec clips</span><span class="w-go">Watch short reels →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOCTORS ============ -->
+    <section class="section doctors" id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Our Experts · আমাদের বিশেষজ্ঞ</span>
+            <h2 class="h2" data-reveal>The voices you<br />can <span class="grad">trust.</span></h2>
+          </div>
+          <p class="lead" data-reveal>Healthalap works only with registered, practising Bangladeshi doctors and specialists. Meet a few of the people behind the conversations.</p>
+        </div>
+        <div class="doc-grid">
+          <article class="doc spot" data-reveal>
+            <div class="doc-img"><img src="assets/img/doctor-1.jpg" alt="Cardiologist" onerror="this.style.display='none'" /></div>
+            <div class="doc-body"><span class="doc-spec">Cardiology</span><h3>Dr. Rafiqul Islam</h3><p>MBBS, MD (Cardiology) · Senior Consultant</p><span class="doc-eps">6 episodes</span></div>
+          </article>
+          <article class="doc spot" data-reveal style="--d:.08s">
+            <div class="doc-img"><img src="assets/img/doctor-2.jpg" alt="Endocrinologist" onerror="this.style.display='none'" /></div>
+            <div class="doc-body"><span class="doc-spec">Endocrinology</span><h3>Dr. Nusrat Jahan</h3><p>MBBS, FCPS (Medicine) · Diabetes Specialist</p><span class="doc-eps">4 episodes</span></div>
+          </article>
+          <article class="doc spot" data-reveal style="--d:.16s">
+            <div class="doc-img"><img src="assets/img/doctor-3.jpg" alt="Lifestyle medicine physician" onerror="this.style.display='none'" /></div>
+            <div class="doc-body"><span class="doc-spec">Lifestyle Medicine</span><h3>Dr. Tanvir Ahmed</h3><p>MBBS, MPH (Nutrition) · Physician</p><span class="doc-eps">5 episodes</span></div>
+          </article>
+          <a href="#contact" class="doc doc-join spot" data-reveal style="--d:.24s">
+            <svg class="join-mark"><use href="#logo-mark" /></svg>
+            <h3>Are you a doctor?</h3>
+            <p>Join the conversation and help millions make better health decisions.</p>
+            <span class="btn btn-sm btn-light">Become a contributor →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARTICLES ============ -->
+    <section class="section articles" id="articles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Latest reads · স্বাস্থ্য টিপস</span>
+            <h2 class="h2" data-reveal>Read it in <span class="grad">five minutes.</span></h2>
+          </div>
+          <button type="button" class="btn btn-ghost magnetic" data-open-guide="heart-attack" data-reveal>Explore all guides →</button>
+        </div>
+        <div class="art-grid">
+          <button type="button" class="art" data-open-guide="heart-attack" data-reveal>
+            <div class="art-img"><img src="assets/img/heart.jpg" alt="" onerror="this.style.display='none'" /></div>
+            <div class="art-body"><span class="art-cat">Heart Health · 5 min</span><h3>Chest pain or gas? 5 signs you should never ignore</h3><p>A cardiologist explains the symptoms that mean “go to the hospital now”.</p></div>
+          </button>
+          <button type="button" class="art" data-open-guide="diabetes" data-reveal style="--d:.08s">
+            <div class="art-img"><img src="assets/img/food.jpg" alt="" onerror="this.style.display='none'" /></div>
+            <div class="art-body"><span class="art-cat">Diabetes &amp; Nutrition · 4 min</span><h3>The Bangladeshi plate, rebalanced — not replaced</h3><p>Keep the bhaat and dal. Change the proportions to protect blood sugar.</p></div>
+          </button>
+          <button type="button" class="art" data-open-post="17" data-reveal style="--d:.16s">
+            <div class="art-img"><img src="assets/img/sleep-mind.jpg" alt="" onerror="this.style.display='none'" /></div>
+            <div class="art-body"><span class="art-cat">Sleep &amp; Lifestyle · 4 min</span><h3>Why the last 30 minutes before sleep decide your morning</h3><p>What screens, late caffeine and poor sleep do to your heart and mood.</p></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 20 HEALTHALAP POSTS SLIDER (Near the End · HealthStory Daily Health Updates) ============ -->
+    <section class="section posts-sec" id="daily-posts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Daily Health Updates · প্রতিদিনের স্বাস্থ্য সচেতনতা</span>
+            <h2 class="h2" data-reveal>Simple visuals.<br /><span class="grad">20 posts that protect families.</span></h2>
+          </div>
+          <div class="posts-head-right" data-reveal>
+            <p class="lead">Every visual card is verified against WHO, CDC or NIDDK sources. Slide through all 20 — tap any card to read the full Bangla guide, copy the caption, or share with family.</p>
+            <div class="posts-toolbar">
+              <span class="slide-counter" id="postsCounter">01 / 20</span>
+              <button type="button" class="auto-btn active" id="postsAutoBtn" aria-pressed="true" title="Toggle auto-slide">
+                <span class="auto-dot"></span> Auto-slide
+              </button>
+              <div class="slider-nav">
+                <button type="button" class="s-arrow" id="postsPrev" aria-label="Previous posts"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+                <button type="button" class="s-arrow" id="postsNext" aria-label="Next posts"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category filter pills -->
+        <div class="filter-bar" id="postsFilter" role="tablist" aria-label="Filter 20 health posts" data-reveal>
+          <button type="button" class="fpill active" data-cat="all">All Posts <span>20</span></button>
+          <button type="button" class="fpill" data-cat="emergency">Emergency · জরুরি <span>6</span></button>
+          <button type="button" class="fpill" data-cat="chronic">Chronic · দীর্ঘমেয়াদি <span>4</span></button>
+          <button type="button" class="fpill" data-cat="habits">Daily Habits · দৈনন্দিন <span>5</span></button>
+          <button type="button" class="fpill" data-cat="family">Family · পরিবার <span>5</span></button>
+        </div>
+      </div>
+
+      <!-- Draggable + Auto-playing horizontal showcase slider -->
+      <div class="carousel-shell">
+        <div class="posts-track" id="postsTrack" aria-live="polite"></div>
+      </div>
+
+      <div class="container">
+        <div class="posts-rail-wrap">
+          <div class="posts-rail"><span id="postsRailFill"></span></div>
+          <span class="posts-hint">Drag, scroll or tap any card to read the full Bangla caption &amp; official WHO/CDC source</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT (Mission & Vision) + FAQ ============ -->
+    <section class="section faq" id="about">
+      <div class="container">
+        <div class="mv-grid" data-reveal>
+          <div class="mv-card">
+            <span class="eyebrow">Our Mission · আমাদের লক্ষ্য</span>
+            <h3>Awareness before emergency.</h3>
+            <p>Deliver clear, doctor-verified Bangla health education through short Reels, visual do's &amp; don'ts, and podcasts — reducing fear, misinformation, and dangerous delays in seeking care.</p>
+          </div>
+          <div class="mv-card mv-card-dark">
+            <span class="eyebrow light">Our Vision · আমাদের স্বপ্ন</span>
+            <h3>Bangladesh's most trusted health conversation.</h3>
+            <p>A future where every Bangladeshi family recognizes early warning signs of stroke, heart attack, diabetes, hypertension and kidney disease — and knows exactly what to do.</p>
+          </div>
+        </div>
+
+        <div class="faq-grid" id="faq">
+          <div>
+            <span class="eyebrow" data-reveal>FAQ</span>
+            <h2 class="h2" data-reveal>Common questions,<br /><span class="grad">clear answers.</span></h2>
+            <p class="lead" data-reveal>Healthalap — “Health” + “আলাপ” (conversation) — is a Bangladesh-based health awareness platform built on doctor-led, evidence-based content.</p>
+          </div>
+          <div class="acc">
+            <details data-reveal open><summary>What is Healthalap?<i></i></summary><div class="acc-body"><p>Healthalap is a digital health-education platform that shares the do's and don'ts of health through informative posts, Facebook Reels, explainer videos, doctor podcasts and talking-head videos — all in clear Bangla and English.</p></div></details>
+            <details data-reveal><summary>Is Healthalap a hospital or clinic?<i></i></summary><div class="acc-body"><p>No. We are not a hospital or clinic. We provide health education and awareness content only.</p></div></details>
+            <details data-reveal><summary>Do you provide prescriptions or online treatment?<i></i></summary><div class="acc-body"><p>No. We do not provide prescriptions, personal diagnosis or treatment. Please consult a qualified doctor for your personal medical care.</p></div></details>
+            <details data-reveal><summary>Where do your health facts come from?<i></i></summary><div class="acc-body"><p>Every post and video is guided by registered Bangladeshi doctors and cross-checked with official global health guidelines including the WHO, CDC and NIDDK — with clickable sources linked on every card.</p></div></details>
+            <details data-reveal><summary>Can I suggest a health topic or ask a question?<i></i></summary><div class="acc-body"><p>Absolutely! Use the Contact form right below or message us on our Facebook page — many of our Reels and episodes start with a viewer's question.</p></div></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / ASK HEALTHALAP (HealthStory Contact Feature) ============ -->
+    <section class="section contact-sec" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow" data-reveal>Contact &amp; Topic Requests · যোগাযোগ</span>
+          <h2 class="h2" data-reveal>Have a question?<br /><span class="grad">Start an alap.</span></h2>
+          <p class="lead" data-reveal>Suggest a health topic for our next Reel, submit a question for our doctors, or reach out as a specialist who wants to contribute.</p>
+          <div class="contact-cards" data-reveal>
+            <a href="https://www.facebook.com/people/HealthAlap/61597936297563/" target="_blank" rel="noopener" class="c-item">
+              <span class="c-ic c-fb"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></span>
+              <div><strong>Message us on Facebook</strong><span>facebook.com/HealthAlap · 1K+ followers</span></div>
+            </a>
+            <div class="c-item">
+              <span class="c-ic c-em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg></span>
+              <div><strong>Medical Emergency in Bangladesh?</strong><span>Don't wait for a reply — call <b>999</b> or go to the nearest hospital immediately.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal novalidate>
+          <div class="cf-row">
+            <label class="field">
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="e.g. Rahim Uddin" autocomplete="name" />
+            </label>
+            <label class="field">
+              <span>Email <b>*</b></span>
+              <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </label>
+          </div>
+          <div class="cf-row">
+            <label class="field">
+              <span>Mobile Number (BD) <b>*</b></span>
+              <input type="tel" name="phone" placeholder="01XXXXXXXXX" required pattern="^(\+?880|0)?1[3-9]\d{8}$" autocomplete="tel" />
+            </label>
+            <label class="field">
+              <span>Inquiry Type</span>
+              <select name="topic">
+                <option value="topic">Suggest a Topic / Reel</option>
+                <option value="qa">Question for Live Q&amp;A</option>
+                <option value="doctor">I'm a Doctor (Collaborate)</option>
+                <option value="general">General Inquiry</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Message / Question</span>
+            <textarea name="message" rows="4" placeholder="Write the health topic, myth, or question you'd like doctors to cover..."></textarea>
+          </label>
+          <div class="cf-foot">
+            <span class="cf-msg" id="contactStatus" role="status" aria-live="polite"></span>
+            <button type="submit" class="btn btn-primary magnetic">Send Message →</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SUBSCRIBE ============ -->
+    <section class="subscribe" id="subscribe">
+      <div class="container">
+        <div class="sub-card" data-reveal>
+          <div class="sub-glow" aria-hidden="true"></div>
+          <svg class="sub-mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+          <span class="eyebrow light">The Weekly Alap</span>
+          <h2 class="h2 light">One email. Every Friday.<br /><span class="grad-light">Healthier every week.</span></h2>
+          <p>New episodes, a doctor's do's &amp; don'ts and one myth busted — straight to your inbox. Free, forever.</p>
+          <form class="sub-form" id="subForm">
+            <input type="email" placeholder="your@email.com" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <span class="sub-note">ফ্রি স্বাস্থ্য টিপস পেতে, আমাদের সাথেই থাকুন · No spam. Unsubscribe anytime.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a href="#top" class="brand"><svg class="brand-mark"><use href="#logo-mark" /></svg><span class="brand-word"><b>Health</b><i>alap</i></span></a>
+          <p>Doctor-led health conversations for every Bangladeshi. সঠিক তথ্য, সুস্থ জীবন।</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/people/HealthAlap/61597936297563/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+            <a href="#watch" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9 .8 10.9v1.8c0 1.9.2 3.7.2 3.7s.2 1.6.9 2.3c.9.9 2 .9 2.6 1 1.8.2 7.5.3 7.5.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.7v-1.8C23.2 9 23 7.2 23 7.2zM9.7 14.9V8.6l6 3.2-6 3.1z"/></svg></a>
+            <a href="#daily-posts" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a href="#reels" aria-label="TikTok"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
+          </div>
+        </div>
+        <div class="foot-cols">
+          <div>
+            <h5>Disease Guides</h5>
+            <button type="button" class="foot-btn" data-open-guide="heart-attack">Angina / Heart Attack</button>
+            <button type="button" class="foot-btn" data-open-guide="hypertension">Hypertension</button>
+            <button type="button" class="foot-btn" data-open-guide="diabetes">Diabetes</button>
+            <button type="button" class="foot-btn" data-open-guide="piles">Piles</button>
+            <button type="button" class="foot-btn" data-open-guide="stroke">Stroke</button>
+            <button type="button" class="foot-btn" data-open-guide="kidney">Kidney Health</button>
+          </div>
+          <div>
+            <h5>Watch &amp; Read</h5>
+            <a href="#reels">Facebook Reels (5)</a>
+            <a href="#daily-posts">20 Health Posts</a>
+            <a href="#podcast">Podcast</a>
+            <a href="#dos">Do's &amp; Don'ts</a>
+          </div>
+          <div>
+            <h5>Healthalap</h5>
+            <a href="#about">About &amp; Mission</a>
+            <a href="#doctors">Our Doctors</a>
+            <a href="#contact">Contact / Ask</a>
+            <a href="#subscribe">Newsletter</a>
+          </div>
+        </div>
+      </div>
+      <p class="disclaimer"><b>Medical disclaimer:</b> Healthalap provides general health information for educational purposes only. এটি সাধারণ স্বাস্থ্যতথ্য, চিকিৎসকের পরামর্শের বিকল্প নয়। Always seek the advice of a qualified doctor with any questions about a medical condition. In an emergency, call 999 or go to the nearest hospital immediately.</p>
+      <div class="foot-bottom">
+        <span>© <span id="year">2026</span> Healthalap. All rights reserved.</span>
+        <span><a href="#about">About</a> · <a href="#faq">FAQ</a> · <a href="#contact">Contact</a></span>
+      </div>
+    </div>
+    <div class="foot-giant" aria-hidden="true"><b>Health</b><i>alap</i></div>
+  </footer>
+
+  <!-- Floating back to top -->
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============ HERO FEATURED VIDEO MODAL ============ -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Featured Reel and Episode">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <button class="modal-x" data-close aria-label="Close">✕</button>
+      <div class="modal-media">
+        <img src="assets/img/hero-podcast.jpg" alt="" onerror="this.style.display='none'" />
+        <div class="modal-overlay">
+          <span class="now-label">Featured · Live on Healthalap Facebook</span>
+          <h3>“বুকে চাপ, সাথে ঘাম? গ্যাস নাও হতে পারে” — Heart Attack Awareness</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary" data-play-featured-reel>Play Facebook Reel Now</button>
+            <button type="button" class="btn btn-light" data-open-guide="heart-attack" data-close>Read Heart Attack Guide</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 20-POST LIGHTBOX MODAL ============ -->
+  <div class="modal post-modal" id="postModal" aria-hidden="true" role="dialog" aria-label="Health post details">
+    <div class="modal-backdrop" data-close-post></div>
+    <div class="post-modal-card">
+      <button type="button" class="modal-x" data-close-post aria-label="Close">✕</button>
+      <div class="pm-media">
+        <img id="pmImg" src="" alt="" />
+        <button type="button" class="pm-nav pm-prev" id="pmPrev" aria-label="Previous post"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="pm-nav pm-next" id="pmNext" aria-label="Next post"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+      <div class="pm-body">
+        <div class="pm-top">
+          <span class="pm-badge" id="pmNum">#01</span>
+          <span class="pm-cat" id="pmCat">Emergency</span>
+        </div>
+        <h3 id="pmTitle" class="bn"></h3>
+        <div id="pmCaption" class="pm-caption bn"></div>
+        <div class="pm-tags" id="pmTags"></div>
+        <a id="pmSource" href="#" target="_blank" rel="noopener" class="pm-source"></a>
+        <div class="pm-actions">
+          <button type="button" class="btn btn-sm btn-dark" id="pmCopy">Copy Bangla Caption</button>
+          <a id="pmShare" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Share on Facebook ↗</a>
+          <button type="button" class="btn btn-sm btn-primary" id="pmGuideBtn" style="display:none">Open Full Guide →</button>
+        </div>
+        <p class="pm-disc bn">এটি সাধারণ স্বাস্থ্যতথ্য, চিকিৎসকের পরামর্শের বিকল্প নয়।</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ REEL THEATER MODAL ============ -->
+  <div class="modal reel-modal" id="reelModal" aria-hidden="true" role="dialog" aria-label="Facebook Reel Player">
+    <div class="modal-backdrop" data-close-reel></div>
+    <div class="reel-modal-card">
+      <button type="button" class="modal-x" data-close-reel aria-label="Close">✕</button>
+      <div class="rm-stage">
+        <div class="rm-embed" id="rmEmbed"></div>
+      </div>
+      <div class="rm-side">
+        <span class="eyebrow light" id="rmCat">Facebook Reel</span>
+        <h3 id="rmTitleBn" class="bn"></h3>
+        <p id="rmTitleEn" class="rm-en"></p>
+        <p id="rmSummary" class="rm-sum bn"></p>
+        <div class="rm-meta" id="rmMeta"></div>
+        <div class="rm-actions">
+          <a id="rmFbLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Watch on Facebook ↗</a>
+          <button type="button" class="btn btn-light btn-sm" id="rmGuideBtn" style="display:none">Open Disease Guide</button>
+          <button type="button" class="btn btn-ghost btn-sm rm-mode-btn" id="rmModeBtn">Use Facebook Embed</button>
+        </div>
+        <div class="rm-switcher">
+          <button type="button" id="rmPrev">← Previous Reel</button>
+          <button type="button" id="rmNext">Next Reel →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ DISEASE GUIDE FULL SHEET (HealthStory Disease Pages) ============ -->
+  <div class="sheet" id="diseaseSheet" aria-hidden="true" role="dialog" aria-label="Disease Guide">
+    <div class="sheet-backdrop" data-close-sheet></div>
+    <div class="sheet-panel">
+      <div class="sheet-bar">
+        <div class="sheet-tabs" id="sheetTabs"></div>
+        <button type="button" class="sheet-close" data-close-sheet aria-label="Close guide">✕ Close</button>
+      </div>
+      <div class="sheet-scroll" id="sheetContent"></div>
+    </div>
+  </div>
+
+  <!-- ============ QUICK BILINGUAL SEARCH MODAL (Ctrl+K) ============ -->
+  <div class="modal search-modal" id="searchModal" aria-hidden="true" role="dialog" aria-label="Search Healthalap">
+    <div class="modal-backdrop" data-close-search></div>
+    <div class="search-card">
+      <div class="search-top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="Search in Bangla or English (e.g. স্ট্রোক, diabetes, kidney, লবণ, piles)..." autocomplete="off" />
+        <button type="button" class="search-esc" data-close-search>ESC</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

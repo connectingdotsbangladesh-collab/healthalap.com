@@ -1,5 +1,5 @@
 /* =========================================================
-   Healthalap — Interactions, Facebook Reels, 20-Post Slider,
+   Healthalap: Interactions, Facebook Reels, 20-Post Slider,
    HealthStory Disease Guides & Bilingual Search
    ========================================================= */
 (() => {
@@ -476,7 +476,7 @@
     postsTrack.innerHTML = filteredPosts.map((p, idx) => `
       <button type="button" class="pcard" data-post-idx="${idx}" aria-label="Post ${p.num}: ${p.titleBn}">
         <div class="pcard-img">
-          <img src="${p.image}" alt="${p.topic} — ${p.titleBn}" loading="lazy" />
+          <img src="${p.image}" alt="${p.topic}: ${p.titleBn}" loading="lazy" />
         </div>
         <div class="pcard-bar">
           <div class="pcard-meta">
@@ -585,7 +585,7 @@
     activePostIdx = idx;
     const p = DATA.posts[idx];
     $('#pmImg').src = p.image;
-    $('#pmImg').alt = `${p.topic} — ${p.titleBn}`;
+    $('#pmImg').alt = `${p.topic}: ${p.titleBn}`;
     $('#pmNum').textContent = `#${p.num} / ${DATA.posts.length}`;
     $('#pmCat').textContent = p.categoryLabel;
     $('#pmTitle').textContent = p.titleBn;
@@ -594,11 +594,11 @@
     const src = $('#pmSource');
     src.href = p.sourceUrl;
     src.textContent = `সূত্র (${p.sourceName}): ${p.sourceUrl} ↗`;
-    $('#pmShare').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.sourceUrl)}&quote=${encodeURIComponent(p.titleBn + ' — Healthalap')}`;
+    $('#pmShare').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(p.sourceUrl)}&quote=${encodeURIComponent(p.titleBn + ' | Healthalap')}`;
     const copyBtn = $('#pmCopy');
     copyBtn.textContent = 'Copy Bangla Caption';
     copyBtn.onclick = () => {
-      const fullText = `${p.caption}\n\nসূত্র: ${p.sourceName} — ${p.sourceUrl}\n${p.hashtags.join(' ')}\n\nএটি সাধারণ স্বাস্থ্যতথ্য, চিকিৎসকের পরামর্শের বিকল্প নয়।`;
+      const fullText = `${p.caption}\n\nসূত্র: ${p.sourceName} (${p.sourceUrl})\n${p.hashtags.join(' ')}\n\nএটি সাধারণ স্বাস্থ্যতথ্য, চিকিৎসকের পরামর্শের বিকল্প নয়।`;
       if (navigator.clipboard) {
         navigator.clipboard.writeText(fullText).then(() => {
           copyBtn.textContent = '✓ Copied! কপি হয়েছে';
@@ -892,7 +892,7 @@
   if (form) form.addEventListener('submit', (e) => {
     e.preventDefault();
     form.classList.add('done');
-    form.innerHTML = '<span style="padding:14px 20px;font-weight:600;color:#5FE3C2">✓ You\'re on the list — ধন্যবাদ! See you Friday.</span>';
+    form.innerHTML = '<span style="padding:14px 20px;font-weight:600;color:#5FE3C2">✓ You\'re on the list, ধন্যবাদ! See you Friday.</span>';
   });
 
   /* ---------- Hero Featured Modal ---------- */

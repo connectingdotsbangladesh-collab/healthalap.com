@@ -1,5 +1,5 @@
 /* =========================================================
-   Healthalap — Content Data (Posts, Facebook Reels & Disease Guides)
+   Healthalap: Content Data (Posts, Facebook Reels & Disease Guides)
    Tip: To add a new Facebook Reel in the future, append one object
    to window.HEALTHALAP_DATA.reels with its Facebook Reel URL.
    ========================================================= */
@@ -49,7 +49,7 @@ window.HEALTHALAP_DATA = (() => {
       fbUrl: 'https://www.facebook.com/61597936297563/videos/1734982628181912/',
       titleBn: 'প্রস্রাবে ফেনা: কিডনির আগাম সংকেত?',
       titleEn: 'Foamy urine: an early kidney warning sign?',
-      summaryBn: 'বারবার প্রস্রাবে অতিরিক্ত ফেনা থাকলে তা প্রোটিন লিকেজ বা কিডনি সমস্যার প্রাথমিক সংকেত হতে পারে — পরীক্ষা করান।',
+      summaryBn: 'বারবার প্রস্রাবে অতিরিক্ত ফেনা থাকলে তা প্রোটিন লিকেজ বা কিডনি সমস্যার প্রাথমিক সংকেত হতে পারে; পরীক্ষা করান।',
       category: 'kidney',
       categoryLabel: 'Kidney · কিডনি',
       duration: '1:03',
@@ -397,11 +397,11 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Oxygen Starvation', desc: 'Without oxygen-rich blood, heart muscle cells begin to suffer permanent damage within minutes.' }
       ],
       riskFactors: ['High Blood Pressure', 'High Cholesterol', 'Smoking & Tobacco', 'Diabetes', 'Obesity', 'Chronic Stress'],
-      symptomsIntro: 'Don\'t wait for cinematic “crushing” pain. Symptoms vary — especially in women and people with diabetes.',
+      symptomsIntro: 'Don\'t wait for cinematic “crushing” pain. Symptoms vary, especially in women and people with diabetes.',
       symptoms: [
-        { tag: 'Classic Sign', title: 'Chest Discomfort', desc: 'Pressure, tightness, squeezing, or fullness in the center of the chest — often mistaken for acidity.' },
+        { tag: 'Classic Sign', title: 'Chest Discomfort', desc: 'Pressure, tightness, squeezing, or fullness in the center of the chest, often mistaken for acidity.' },
         { tag: 'Radiating', title: 'Upper Body Pain', desc: 'Discomfort spreading to the left arm, both arms, shoulders, neck, jaw, back, or upper stomach.' },
-        { tag: 'Sudden', title: 'Shortness of Breath', desc: 'Sudden breathlessness while resting — can happen even without strong chest pain.' },
+        { tag: 'Sudden', title: 'Shortness of Breath', desc: 'Sudden breathlessness while resting; can happen even without strong chest pain.' },
         { tag: 'Silent Sign', title: 'Cold Sweat & Nausea', desc: 'Unexplained cold sweating, sudden dizziness, lightheadedness, or vomiting.' }
       ],
       actionTitle: 'Immediate Action & Treatment',
@@ -417,7 +417,7 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Never Skip Prescribed Meds', desc: 'Take blood thinners, statins, or beta-blockers strictly as directed by your cardiologist.' },
         { title: 'Quit Tobacco Completely', desc: 'Smoking accelerates clot formation and doubles heart-attack risk even in your 30s.' },
         { title: 'Move 30 Min Daily', desc: 'Brisk walking strengthens the heart, lowers LDL cholesterol, and improves blood pressure.' },
-        { title: 'Routine Lipid & BP Checks', desc: 'Monitor BP, blood sugar, and cholesterol yearly after age 30 — earlier with family history.' }
+        { title: 'Routine Lipid & BP Checks', desc: 'Monitor BP, blood sugar, and cholesterol yearly after age 30, or earlier with family history.' }
       ],
       faqs: [
         { q: 'What is the difference between a heart attack and cardiac arrest?', a: 'A heart attack is a circulation (“plumbing”) problem where an artery blocks blood flow. Cardiac arrest is an “electrical” emergency where the heart suddenly stops beating.' },
@@ -446,7 +446,7 @@ window.HEALTHALAP_DATA = (() => {
       riskFactors: ['Extra Table Salt', 'Sedentary Lifestyle', 'Overweight', 'Family History', 'Chronic Stress', 'Tobacco & Smoking'],
       symptomsIntro: 'Most people with dangerous blood pressure feel completely normal. Severe spikes may cause warning signs.',
       symptoms: [
-        { tag: 'Most Common', title: 'No Symptoms at All', desc: 'Hypertension silently damages arteries for years — only a BP cuff reveals it.' },
+        { tag: 'Most Common', title: 'No Symptoms at All', desc: 'Hypertension silently damages arteries for years; only a BP cuff reveals it.' },
         { tag: 'Warning', title: 'Morning Headaches', desc: 'Persistent dull headaches at the back of the head when pressure spikes very high.' },
         { tag: 'Eye Strain', title: 'Blurred Vision', desc: 'High pressure can injure tiny blood vessels in the retina over time.' },
         { tag: 'Emergency', title: 'Chest Pain or Dizziness', desc: 'Seek immediate medical evaluation if high BP accompanies chest pain, numbness, or breathlessness.' }
@@ -455,7 +455,7 @@ window.HEALTHALAP_DATA = (() => {
       actions: [
         { title: 'Measure Properly & Regularly', desc: 'Sit quietly for 5 minutes with back supported and arm at heart level. Keep a written BP log.' },
         { title: 'Cut Salt Below 5g / Day', desc: 'Remove raw table salt, cut salty snacks/pickles, and watch hidden sodium in packaged foods.' },
-        { title: 'Stay Consistent with Medicine', desc: 'A normal reading means your medicine is working — never stop or halve doses on your own.' }
+        { title: 'Stay Consistent with Medicine', desc: 'A normal reading means your medicine is working; never stop or halve doses on your own.' }
       ],
       calloutTitle: 'Check It, Don\'t Guess It',
       calloutDesc: 'WHO recommends adults keep total salt under 5 grams (less than one teaspoon) per day and check blood pressure routinely after age 30.',
@@ -467,8 +467,8 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Manage Daily Stress', desc: 'Breathing breaks, reducing screen overload, and regular physical activity calm vascular tension.' }
       ],
       faqs: [
-        { q: 'My BP is normal now — can I stop taking my medicine?', a: 'No. Your BP is normal because the medicine is doing its job. Stopping suddenly can trigger a dangerous rebound spike and stroke. Only your doctor should adjust doses.' },
-        { q: 'Does stress cause high blood pressure?', a: 'Stress causes temporary pressure spikes and often drives poor sleep, overeating, and smoking — all of which raise long-term blood pressure.' },
+        { q: 'My BP is normal now, can I stop taking my medicine?', a: 'No. Your BP is normal because the medicine is doing its job. Stopping suddenly can trigger a dangerous rebound spike and stroke. Only your doctor should adjust doses.' },
+        { q: 'Does stress cause high blood pressure?', a: 'Stress causes temporary pressure spikes and often drives poor sleep, overeating, and smoking, all of which raise long-term blood pressure.' },
         { q: 'How often should I check my BP if I feel healthy?', a: 'At least once a year after age 30, and more frequently if your readings exceed 130/80 or if hypertension runs in your family.' }
       ],
       reelIds: ['2711978869231149', '2394015058060741'],
@@ -484,7 +484,7 @@ window.HEALTHALAP_DATA = (() => {
       kpiValue: 'HbA1c',
       kpiLabel: '3-month blood sugar check (6.5%+ = diabetes)',
       mechanismTitle: 'Why Diabetes Happens',
-      mechanismIntro: 'Diabetes occurs when your body cannot properly produce or respond to insulin — the hormone that moves glucose from blood into cells for energy.',
+      mechanismIntro: 'Diabetes occurs when your body cannot properly produce or respond to insulin, the hormone that moves glucose from blood into cells for energy.',
       mechanisms: [
         { title: 'Insulin Resistance (Type 2)', desc: 'Body cells stop responding efficiently to insulin, leaving excess sugar circulating in blood.' },
         { title: 'No Insulin Production (Type 1)', desc: 'The immune system attacks pancreas cells, stopping natural insulin production.' },
@@ -501,20 +501,20 @@ window.HEALTHALAP_DATA = (() => {
       actionTitle: 'Diagnosis & Management Plan',
       actions: [
         { title: 'Get Tested (HbA1c & Fasting)', desc: 'A simple blood test reveals your 3-month average sugar. Catching prediabetes early lets you reverse course.' },
-        { title: 'Follow Prescribed Therapy', desc: 'Take Metformin, other oral meds, or insulin consistently as advised — never skip or self-adjust.' },
+        { title: 'Follow Prescribed Therapy', desc: 'Take Metformin, other oral meds, or insulin consistently as advised; never skip or self-adjust.' },
         { title: 'Rebalance Your Plate', desc: 'Fill half the plate with vegetables, a quarter with protein (fish/dal/egg), and a quarter with rice/roti.' }
       ],
       calloutTitle: 'Complications are Preventable',
       calloutDesc: 'Keeping blood sugar, blood pressure, and annual kidney/eye/foot exams on track lets you live a full, healthy life with diabetes.',
       habitsTitle: 'Daily Habits Living With Diabetes',
       habits: [
-        { title: 'Check Your Feet Every Day', desc: 'Nerve damage can hide painless cuts or blisters — inspect soles daily (use a mirror if needed).' },
+        { title: 'Check Your Feet Every Day', desc: 'Nerve damage can hide painless cuts or blisters; inspect soles daily (use a mirror if needed).' },
         { title: 'Annual Kidney & Eye Exams', desc: 'Ask your doctor for yearly urine albumin (ACR), serum creatinine/eGFR, and dilated eye checks.' },
         { title: 'Walk After Meals', desc: 'Even a 15–20 minute post-meal walk noticeably flattens blood-sugar spikes.' },
         { title: '5–10% Weight Reduction', desc: 'Modest, steady weight loss sharply improves insulin sensitivity.' }
       ],
       faqs: [
-        { q: 'Does diabetes only happen from eating sweets?', a: 'No. Excess refined carbs, sedentary habits, belly fat, poor sleep, stress, and family genetics all drive Type 2 diabetes — not sugar alone.' },
+        { q: 'Does diabetes only happen from eating sweets?', a: 'No. Excess refined carbs, sedentary habits, belly fat, poor sleep, stress, and family genetics all drive Type 2 diabetes, not sugar alone.' },
         { q: 'Can Type 2 diabetes go into remission?', a: 'While there is no instant cure, early Type 2 diabetes can often be well-controlled and sometimes put into remission through sustained weight loss, diet, and exercise under medical guidance.' },
         { q: 'Do I have to give up rice completely?', a: 'Not necessarily. Controlling portion size (a quarter plate of rice alongside plenty of vegetables and protein) matters far more than eliminating traditional food altogether.' }
       ],
@@ -527,7 +527,7 @@ window.HEALTHALAP_DATA = (() => {
       nameBn: 'পাইলস (অর্শ)',
       badges: ['Piles Awareness', 'Treatable'],
       headline: 'Stop Suffering in Silence.',
-      lead: 'Piles are extremely common in Bangladesh yet widely ignored out of embarrassment — or mistreated by unqualified quacks. Early diet care and proper medical advice prevent surgery.',
+      lead: 'Piles are extremely common in Bangladesh yet widely ignored out of embarrassment, or mistreated by unqualified quacks. Early diet care and proper medical advice prevent surgery.',
       kpiValue: '< 10%',
       kpiLabel: 'Cases actually require surgery when treated early',
       mechanismTitle: 'Why Piles Occur',
@@ -538,7 +538,7 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Pregnancy & Genetics', desc: 'Increased pelvic pressure during pregnancy, obesity, or inherited weak vein walls increase risk.' }
       ],
       riskFactors: ['Low-Fiber Diet', 'Low Water Intake', 'Phone Use on Toilet', 'Chronic Constipation', 'Heavy Lifting', 'Sedentary Sitting'],
-      symptomsIntro: 'Symptoms vary between internal and external piles. Never ignore rectal bleeding — always get evaluated by a qualified doctor.',
+      symptomsIntro: 'Symptoms vary between internal and external piles. Never ignore rectal bleeding; always get evaluated by a qualified doctor.',
       symptoms: [
         { tag: 'Common', title: 'Painless Bright Red Bleeding', desc: 'Seeing bright red blood on tissue or in the toilet bowl during or right after bowel movements.' },
         { tag: 'Discomfort', title: 'Itching & Irritation', desc: 'Persistent anal itching or dampness caused by mucus discharge.' },
@@ -552,10 +552,10 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'See a Qualified Surgeon (Avoid Quacks)', desc: 'Most cases resolve with medicine or painless clinic procedures (rubber band ligation). Avoid corrosive “herbal paste” treatments.' }
       ],
       calloutTitle: 'Hydration + Fiber First',
-      calloutDesc: 'Never assume all rectal bleeding is “just piles” — fissures, polyps, or colorectal conditions need proper medical evaluation.',
+      calloutDesc: 'Never assume all rectal bleeding is “just piles”; fissures, polyps, or colorectal conditions need proper medical evaluation.',
       habitsTitle: 'Preventing Recurrence',
       habits: [
-        { title: 'Leave Your Phone Outside', desc: 'Keep toilet visits under 5 minutes — prolonged sitting silently worsens hemorrhoids.' },
+        { title: 'Leave Your Phone Outside', desc: 'Keep toilet visits under 5 minutes; prolonged sitting silently worsens hemorrhoids.' },
         { title: 'Don\'t Delay the Urge', desc: 'Holding stool dries it out and makes straining inevitable later.' },
         { title: 'Never Strain Hard', desc: 'Use a small footstool to elevate knees slightly, making bowel passage easier.' },
         { title: 'Stay Active Daily', desc: 'Regular walking stimulates healthy gut motility and relieves pelvic vein congestion.' }
@@ -573,8 +573,8 @@ window.HEALTHALAP_DATA = (() => {
       nameEn: 'Stroke',
       nameBn: 'স্ট্রোক',
       badges: ['Brain Emergency', 'BE FAST'],
-      headline: 'Face Drooping? Act Now — Every Minute Counts.',
-      lead: 'A stroke cuts blood supply to part of the brain. Recognizing sudden face droop, arm weakness, or slurred speech — even if it fades — and rushing to a stroke-ready hospital saves speech, movement, and life.',
+      headline: 'Face Drooping? Act Now; Every Minute Counts.',
+      lead: 'A stroke cuts blood supply to part of the brain. Recognizing sudden face droop, arm weakness, or slurred speech, even if it fades, and rushing to a stroke-ready hospital saves speech, movement, and life.',
       kpiValue: 'BE FAST',
       kpiLabel: 'Note the exact time symptoms started',
       mechanismTitle: 'Why Strokes Happen',
@@ -585,10 +585,10 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Mini-Stroke (TIA)', desc: 'Temporary symptoms that disappear within minutes are an urgent warning of a major stroke ahead.' }
       ],
       riskFactors: ['Uncontrolled High BP', 'Diabetes', 'Smoking', 'High Cholesterol', 'Heart Rhythm Issues', 'Physical Inactivity'],
-      symptomsIntro: 'Stroke hits suddenly. Even ONE of these signs is a hospital emergency — do not wait to see if it improves.',
+      symptomsIntro: 'Stroke hits suddenly. Even ONE of these signs is a hospital emergency; do not wait to see if it improves.',
       symptoms: [
-        { tag: 'F · Face', title: 'One Side Droops', desc: 'Ask the person to smile — does one side of the face droop or feel numb?' },
-        { tag: 'A · Arms', title: 'Sudden Arm Weakness', desc: 'Ask them to raise both arms — does one arm drift downward or feel heavy?' },
+        { tag: 'F · Face', title: 'One Side Droops', desc: 'Ask the person to smile: does one side of the face droop or feel numb?' },
+        { tag: 'A · Arms', title: 'Sudden Arm Weakness', desc: 'Ask them to raise both arms: does one arm drift downward or feel heavy?' },
         { tag: 'S · Speech', title: 'Slurred or Garbled Speech', desc: 'Sudden trouble speaking, slurring words, or difficulty understanding simple sentences.' },
         { tag: 'B & E', title: 'Balance or Sudden Vision Loss', desc: 'Sudden loss of balance, severe unexplained headache, or sudden trouble seeing in one or both eyes.' }
       ],
@@ -605,10 +605,10 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Control Blood Pressure First', desc: 'Hypertension is the single biggest preventable driver of stroke in Bangladesh.' },
         { title: 'Keep Diabetes & Lipids in Range', desc: 'Steady blood sugar and cholesterol prevent arterial plaque buildup.' },
         { title: 'Stop All Tobacco & Jorda', desc: 'Both smoked and smokeless tobacco damage blood vessel linings.' },
-        { title: 'Teach Your Family the Signs', desc: 'A stroke patient often cannot call for help themselves — family awareness saves them.' }
+        { title: 'Teach Your Family the Signs', desc: 'A stroke patient often cannot call for help themselves; family awareness saves them.' }
       ],
       faqs: [
-        { q: 'Should I give aspirin at home if I suspect a stroke?', a: 'No! Never give aspirin before a CT scan — if the stroke is caused by a brain bleed (hemorrhagic), aspirin can make the bleeding worse.' },
+        { q: 'Should I give aspirin at home if I suspect a stroke?', a: 'No! Never give aspirin before a CT scan; if the stroke is caused by a brain bleed (hemorrhagic), aspirin can make the bleeding worse.' },
         { q: 'If slurred speech clears up after 10 minutes, is it safe to stay home?', a: 'No. That could be a TIA (mini-stroke), which is a red-alert warning of an impending major stroke. Go to the hospital the same day.' },
         { q: 'Why does the hospital ask for the exact time symptoms started?', a: 'Clot-busting medication for ischemic stroke is most effective within a strict early window (typically 4.5 hours from onset).' }
       ],
@@ -632,7 +632,7 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Late Discovery', desc: 'Kidneys can lose a large share of function before swelling or fatigue finally show up.' }
       ],
       riskFactors: ['Diabetes', 'High Blood Pressure', 'OTC Painkillers (NSAIDs)', 'Unverified Herbal Remedies', 'High-Salt Diet', 'Family History'],
-      symptomsIntro: 'Early kidney disease is silent — testing is essential. Watch for these warning clues.',
+      symptomsIntro: 'Early kidney disease is silent; testing is essential. Watch for these warning clues.',
       symptoms: [
         { tag: 'Early Clue', title: 'Persistent Foamy Urine', desc: 'Thick foam in urine that doesn\'t vanish quickly may indicate protein (albumin) leaking from kidneys.' },
         { tag: 'Fluid Retention', title: 'Swollen Feet or Puffy Eyes', desc: 'Puffiness around eyes in the morning or swelling in ankles and feet.' },
@@ -655,8 +655,8 @@ window.HEALTHALAP_DATA = (() => {
         { title: 'Review Medications Yearly', desc: 'Ask your doctor to check whether any regular pills affect kidney function.' }
       ],
       faqs: [
-        { q: 'Does foamy urine always mean kidney disease?', a: 'Not always — fast urine flow or mild dehydration can cause bubbles. But persistent, thick foam warrants a simple, inexpensive urine routine/albumin test.' },
-        { q: 'Which painkillers are risky for kidneys?', a: 'Frequent or high-dose NSAID painkillers (like ibuprofen, diclofenac, naproxen, ketorolac) taken without supervision can harm kidneys — especially in older adults, diabetics, or dehydrated people.' },
+        { q: 'Does foamy urine always mean kidney disease?', a: 'Not always; fast urine flow or mild dehydration can cause bubbles. But persistent, thick foam warrants a simple, inexpensive urine routine/albumin test.' },
+        { q: 'Which painkillers are risky for kidneys?', a: 'Frequent or high-dose NSAID painkillers (like ibuprofen, diclofenac, naproxen, ketorolac) taken without supervision can harm kidneys, especially in older adults, diabetics, or dehydrated people.' },
         { q: 'Can kidney damage be reversed?', a: 'Sudden (acute) kidney injury often recovers if treated promptly. Chronic scarring cannot be reversed, but early detection can protect remaining kidney function for decades.' }
       ],
       reelIds: ['1165876649691640', '1734982628181912'],
